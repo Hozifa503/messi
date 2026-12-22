@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Messi - The Goat</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel=stylesheet href="style.css">
 </head>
 <body>
@@ -21,7 +21,7 @@
                 <div class="link"><a href="#Records">Records</a></div>
                 <div class="link legacy-btn"><a href="#Legacy">Legacy</a></div>
             </div>
-            <i class="fa-solid fa-list"></i>
+            <i class="fa-solid fa-bars list" onclick="list()"></i>
         </div>
         <div class="dropdown">
             <div class="links">
@@ -31,9 +31,10 @@
                 <a href="">Carrer</a>
                 <a href="">Records</a>
                 <a href="">Legacy</a>
-                <i class="fa-solid fa-x"></i>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
             </div>
         </div>
+    </nav>        
         <section>
             <div class="main-container">
                 <div class="image">
@@ -55,6 +56,15 @@
                 </div>
             </div>
         </section>
-    </nav>
+        <script>
+            function list(){
+                document.querySelector(".dropdown").classList.add("open");
+                document.querySelector("nav .list").style.display = "none";
+            }
+            function cancel(){
+                document.querySelector(".dropdown").classList.remove("open");
+                document.querySelector("nav .list").style.display = "";
+            }
+        </script>
 </body>
 </html>
